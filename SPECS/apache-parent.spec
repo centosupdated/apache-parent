@@ -1,6 +1,6 @@
 Name:           apache-parent
 Version:        10
-Release:        12%{?dist}
+Release:        14%{?dist}
 Summary:        Parent pom file for Apache projects
 Group:          Development/Libraries
 License:        ASL 2.0
@@ -40,7 +40,13 @@ cp %{SOURCE1} LICENSE
 %doc LICENSE
 
 %changelog
-* Thu Aug 29 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 10-13
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 10-14
+- Mass rebuild 2013-12-27
+
+* Thu Dec 19 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 10-13
+- Fix a typo in changelog
+
+* Thu Aug 29 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 10-12
 - Add missing R: apache-resource-bundles
 
 * Mon Aug 26 2013 Michal Srb <msrb@redhat.com> - 10-11
